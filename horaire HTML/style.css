@@ -1,0 +1,54 @@
+h1{
+    font-style: italic;
+    font-family: Verdana, Geneva, Tahoma, sans-serif ;
+    color: rgb(174, 21, 87);
+    font-size: larger;
+}
+body{
+    background-color: bisque;
+}
+table, th, td{
+    text-align: center;
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+th, td{
+   width: 100px;
+   height: 40px;
+}
+table{
+    width: 100%;
+}
+.c1 {
+    background-color: rgb(242, 128, 242);
+}
+.c2{
+    background-color:rgb(236, 133, 184);
+}
+.c3{
+    background-color: rgb(194, 22, 131);
+}
+.c4{
+    background-color: rgb(216, 166, 215);
+}
+.c5{
+    background-color: rgb(238, 183, 194);
+}
+.c6{
+    background-color: rgb(246, 212, 250);
+}
+.c7{
+    background-color: rgb(183, 125, 238);
+}
+.c8{
+    background-color: rgb(215, 191, 237);
+}
+.c9{
+    background-color: rgb(247, 177, 209);
+}
+.c0{
+    background-color: white;
+}
+.h{
+    background-color: deeppink;
+}

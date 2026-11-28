@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<repertoire>
+    <personne>
+        <sexe>Femme</sexe>
+        <nom>Bustier</nom>
+        <prénom>Milène</prénom>
+        <adresse>Rue des Batelier 26, 5091 Mons</adresse>
+        <telephone>0467 70 77 97</telephone>
+        <email>milene1234@gmail.com</email>
+    </personne>
+    <personne>
+        <sexe>Femme</sexe>
+        <nom>Bustier</nom>
+        <prénom>Lorraine</prénom>
+        <adresse>Rue des Mousquetaires 49, 5091 Mons</adresse>
+        <telephone>0467 60 66 96</telephone>
+        <email>quichelorraine@gmail.com</email>
+    </personne>
+</repertoire>

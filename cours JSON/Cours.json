@@ -1,0 +1,11 @@
+{
+    "cours": "Français",
+    "semestre": "Q1",
+    "année": 2026,
+    "étudiants": [
+        {"Nom": "Tiroir", "Prénom": "Laura"},
+        {"Nom": "Ashraf", "Prénom": "Jibril"},
+        {"Nom": "Reale", "Prénom": "Pietro"}
+
+    ]
+}

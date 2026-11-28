@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Random</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Mon Horaire</h1>
+    
+    <table>
+        <colgroup>
+            <col span="6">
+            <col span="2" style="background-color: rgb(172, 1, 172);">
+        </colgroup>
+      <tr style="background-color: rgb(251, 96, 179)";>
+        <th></th>
+        <th>Monday</th>
+        <th>Tuesday</th>
+        <th>Wednesday</th>
+        <th>Thursday</th>
+        <th>Friday</th>
+        <th>Saturday</th>
+        <th>Sunday</th>
+      </tr>
+
+      <!-- Cours du Matin -->
+       <!-- Code couleur des cours
+
+        c1 = LPP1
+        c2 = MPP1
+        c3 = Compta
+        c4 = FBD1
+        c5 = Archi
+        c6 = C.I
+        c7 = Math1
+        c8 = Anglaid
+        c9 = Pause
+        c0 = autre
+        h = heure
+      
+       -->
+      <tr>
+        <th class="h">08:30</th>
+        <td class="c1" rowspan="2">LPP1</td>
+        <td class="c0" rowspan="2">Activité prés.</td>
+        <td class="c1" rowspan="2">LPP1</td>
+        <td class="c3" rowspan="2">Comptabilité</td>
+        <td class="c1" rowspan="2">LPP1</td>
+        <td></td>
+        <td></td>
+      </tr>
+
+      <tr>
+        <th class="h">09:30</th>
+        <td></td>
+        <td></td>
+      </tr>
+
+      <tr>
+        <th class="h">10:30</th>
+        <td class="c9" colspan="7" ; style="text-align: center" ;>Pause</td>
+      </tr>
+
+      <!-- Cours Avant-Midi -->
+      <tr>
+        <th class="h">10:45</th>
+        <td class="c2" rowspan="2">MPP1</td>
+        <td class="c1">LPP1</td>
+        <td class="c8" rowspan="2">Anglais</td>
+        <td class="c4" rowspan="2">FBD1</td>
+        <td class="c6" rowspan="2">Concept Internet</td>
+        <td></td>
+        <td></td>
+      </tr>
+
+      <tr>
+        <th class="h">11:45</th>
+        <td class="c0"></td>
+        <td></td>
+        <td></td>
+        
+      </tr>
+
+      <tr>
+        <th class="h">12:45</th>
+        <td class="c9" colspan="7" ; style="text-align: center" ;>Pause</td>
+      </tr>
+
+      <!-- Cours Après-Midi -->
+      <tr>
+        <th class="h">13:30</th>
+        <td class="c2" rowspan="2">MPP1</td>
+        <td class="c0" rowspan="2">Cours déplacés</td>
+        <td class="c3" rowspan="2">Comptabilité</td>
+        <td class="c5" rowspan="2">Architecture</td>
+        <td class="c7" rowspan="2">Math1</td>
+        <td></td>
+        <td></td>
+      </tr>
+
+      <tr>
+        <th class="h">14:30</th>
+        <td></td>
+        <td></td>
+      </tr>
+
+      <tr>
+        <th class="h">15:30</th>
+        <td class="c9"  colspan="7" ; style="text-align: center" ;>Fin des cours</td>
+      </tr>
+    </table>
+  </body>
+</html>
